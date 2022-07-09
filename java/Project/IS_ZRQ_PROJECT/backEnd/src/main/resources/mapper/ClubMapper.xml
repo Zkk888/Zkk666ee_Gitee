@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+		PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+		"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.qdkjd.lovesports.dao.ClubDao">
+	<select id="selectAll" resultType="ClubModel">
+		select * from club
+	</select>
+
+	<select id="selects" parameterType="ClubModel" resultType="ClubModel">
+		<bind name="bindName" value="'%' + ${name} + '%'"/>
+		select * from club
+		<where>
+			<if test="@Ognl@isNotEmpty(name)">and name like #{bindName}</if>
+			<if test="@Ognl@isNotEmpty(sports)">and sports = #{sports}</if>
+		</where>
+	</select>
+
+	<insert id="insert" parameterType="ClubModel">
+		insert into club(id, name, icon, icon_name, introduction, order_no, customer_id, is_main, manager_id, address, phone, sports)
+		VALUE (#{id}, #{name}, #{icon}, #{iconName}, #{introduction}, #{orderNo},#{customerId},#{isMain},#{managerId},#{address},#{phone},#{sports})
+	</insert>
+
+	<update id="update" parameterType="ClubModel">
+		update club set
+		name = #{name},
+		icon = #{icon},
+		icon_name = #{iconName},
+		introduction = #{introduction},
+		order_no = #{orderNo},
+		customer_id = #{customerId},
+		is_main = #{isMain},
+		manager_id = #{managerId},
+		address = #{address},
+		phone = #{phone},
+		sports = #{sports}
+		where id = #{id}
+	</update>
+</mapper>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+		PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+		"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.qdkjd.lovesports.dao.TrainDao">
+	<select id="selects" parameterType="TrainModel" resultType="TrainModel">
+		select * from train
+	</select>
+
+		<select id="selectAll" resultType="TrainExtraModel">
+		select * from trainExtraInformation
+	</select>
+
+	<insert id="insert" >
+		insert into train(id,train_name,train_starttime,train_end_time,train_address,manager,personnel)
+		VALUE (#{id},  #{trainName}, #{trainStartTime},#{trainEndTime},#{trainAddress},#{manager},#{personnel})
+	</insert>
+
+
+	<update id="update" >
+		update train set 
+			train_name = #{trainName},
+			train_starttime = #{trainStartTime},
+			train_end_time = #{trainEndTime},
+			train_address = #{trainAddress},
+			manager = #{manager},
+			personnel = #{personnel} 
+		where id = #{id}
+	</update>
+
+	<delete id="delete" >
+		delete from train where id = #{id}
+	</delete>
+</mapper>

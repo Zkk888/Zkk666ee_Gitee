@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+		PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+		"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.qdkjd.lovesports.dao.EventDao">
+	<select id="selects" parameterType="EventModel" resultType="EventModel">
+		<bind name="bindName" value="'%' + #{matchName} + '%'"/>
+		select * from match_apply
+		<where>
+			<if test="@Ognl@isNotEmpty(matchName)">and match_name like #{bindName}</if>
+		</where>
+	</select>
+
+	<insert id="insert" parameterType="EventModel">
+		insert into match_apply(id, clubId, matchName, matchType, startTime,endTime, matchStartTime, matchEndTime, manager_id, matchExplain, userId, ifApply,addressId,remarks,createtime,updatetime,release)
+		VALUE (#{id}, #{clubId}, #{matchName}, #{matchType}, #{startTime}, #{endTime},#{matchStartTime},#{matchEndTime},#{managerId},#{matchExplain},#{userId},#{ifApply},#{addressId},#{remarks},#{createtime},#{updatetime},#{release})
+	</insert>
+
+	<update id="update" parameterType="EventModel">
+		update match_apply set
+			id = #{id},
+			clubId = #{clubId},
+			matchName = #{matchName},
+			matchType = #{matchType},
+			startTime = #{startTime},
+			EndTime = #{endTime},
+			matchStartTime = #{matchStartTime},
+			matchEndTime = #{matchEndTime},
+			matchExplain = #{matchExplain},
+			userId = #{userId},
+			ifApply = #{ifApply},
+			addressId = #{addressId},
+			remarks = #{remarks},
+			createtime = #{createtime},
+     	updatetime = #{updatetime},
+      release = #{release}
+		where id = #{id}
+	</update>
+
+	<delete id="delete" parameterType="EventModel">
+		delete from match_apply where id = #{id}
+	</delete>
+</mapper>

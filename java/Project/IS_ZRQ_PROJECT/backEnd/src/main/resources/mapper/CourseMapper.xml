@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+		PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+		"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.qdkjd.lovesports.dao.CourseDao">
+	<select id="selects" parameterType="CourseModel" resultType="CourseModel">
+		select * from course
+	</select>
+
+	<insert id="insert" parameterType="CourseModel">
+		insert into course (id, org_id, name, classify_id, classlength, cridti)
+			value (#{id}, #{orgId}, #{name}, #{classifyId}, #{classlength}, #{criditi})
+	</insert>
+
+	<update id="update" parameterType="CourseModel">
+		update course set
+			org_id = #{orgId},
+		    name = #{name},
+		    classify_id = #{classifyId},
+		    classlength = #{classlength},
+		    cridti = #{criditi}
+		where id = #{id}
+	</update>
+
+	<delete id="delete" parameterType="CourseModel">
+		delete from course where id = #{id}
+	</delete>
+</mapper>

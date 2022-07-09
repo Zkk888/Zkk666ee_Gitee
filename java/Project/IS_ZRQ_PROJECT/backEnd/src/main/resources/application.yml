@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://211.87.147.137:3306/sports_reform?characterEncoding=utf8&useSSL=false&allowMultiQueries=true
+    username: isports
+    password: sports_reform
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.qdkjd.lovesports.model
+  configuration:
+    map-underscore-to-camel-case: true
+#home_address->homeAddress
+logging:
+  level:
+    com.qdkjd.lovesports.dao: debug
+
+pagehelper:
+  helper-dialect: mysql
+  reasonable: true
+  support-methods-arguments: true
+  params: count=countSql
+
+server:
+  port: 8090

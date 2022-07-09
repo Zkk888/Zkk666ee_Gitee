@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+		PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+		"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.qdkjd.lovesports.dao.StudentDao">
+	<select id="selects" parameterType="StudentModel" resultType="StudentModel">
+		<bind name="patternName" value="'%' + name + '%'"/>
+		select * from student
+		<where>
+			<if test="@Ognl@isNotEmpty(studentNumber)">and student_number = #{studentNumber}</if>
+			<if test="@Ognl@isNotEmpty(name)">and name like #{patternName}</if>
+			<if test="@Ognl@isNotEmpty(orgId)">and org_id = #{orgId}</if>
+		</where>
+	</select>
+
+	<insert id="insert" parameterType="StudentModel">
+		insert into student(student_id, name, student_number, password, tel, grade, classes, admission_date, department,
+		                    university, sex, birthday, user_id, speciality, org_id)
+		                    VALUE (#{studentId}, #{name}, #{password}, #{tel}, #{grade}, #{classes}, #{admissionDate},
+		                           #{department}, #{university}, #{sex}, #{birthday}, #{userId}, #{speciality}, #{orgId})
+	</insert>
+
+	<update id="update" parameterType="StudentModel">
+		update student set org_id = #{orgId}, department = #{department} where student_id = #{studentId}
+	</update>
+
+	<delete id="delete" parameterType="StudentModel">
+		delete from student where student_id = #{studentId}
+	</delete>
+</mapper>

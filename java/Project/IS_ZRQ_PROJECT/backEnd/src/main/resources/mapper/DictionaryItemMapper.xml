@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+		PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+		"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.qdkjd.lovesports.dao.DictionaryItemDao">
+  <select id="selects" parameterType="DictionaryItemModel" resultType="DictionaryItemModel">
+    select * from dictionary_item 
+    <where>
+      <if test="@Ognl@isNotEmpty(dictionaryId)">and dictionary_id=#{dictionaryId}</if>
+    </where>
+  </select>
+
+  <select id="selectByCategory" parameterType="DictionaryModel" resultType="DictionaryItemModel">
+    select * from dictionary_item where dictionary_id in (select id from dictionary where code=#{code});
+  </select>
+
+  <insert id="insert" parameterType="DictionaryItemModel">
+    insert into dictionary_item(id,name,code,description,dictionary_id,parent_id,)value()
+  </insert>
+</mapper>
