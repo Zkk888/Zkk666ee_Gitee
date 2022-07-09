@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<link rel="stylesheet" type="text/css" href="index.css" />
+	</head>
+	<body>
+		<!--大的div-->
+		<div id="box">
+			<!--钟表、直升机、分数的div-->
+			<div id="section1">
+				<!--时钟-->
+				<div id="clock">
+					<p id="count">0</p>
+				</div>
+				<!--直升机-->
+				<img src="img/直升机.gif" id="helicopter"/>
+				<!--分数框-->
+				<div id="scoreboard">
+					<p id="score">0</p>
+				</div>
+			</div>
+			
+			<div id="section2">
+				<!--小魔女-->
+				<img src="img/魔理沙_待机.png" id="marisa"/>
+				<!--小蔡同学-->
+				<img src="img/cai1.png" id="cai"/>
+				<!--垃圾桶-->
+				<div id="bin">
+					<img src="img/湿垃圾桶.png" />
+					<img src="img/干垃圾桶.png"  />
+					<img src="img/可回收垃圾桶.png"  />
+					<img src="img/有害垃圾桶.png"/>
+				</div>
+			</div>
+			
+			<div id="section3">
+				<img onclick="clickbutton(this,1)" src="img/厨余垃圾.png" />
+				<!--按下的时候传  本身   1标识-->
+				<img onclick="clickbutton(this,2)" src="img/干垃圾.png" />
+				<img onclick="clickbutton(this,3)" src="img/可回收垃圾.png" />
+				<img onclick="clickbutton(this,4)" src="img/有害垃圾.png" />
+			</div>
+			<div id="hSec">
+				<img src="img/可回收垃圾/啤酒瓶.png" class="rubbish_recycle_rub" id="rub_R"/>
+			</div>
+		</div>
+		<!--垃圾-->
+		
+		
+		<!--先引入jQuery-->
+		<script type="text/javascript"  src="css/jquery-2.1.0.js"></script>
+		<!--再引入js-->
+		<script type="text/javascript"  src="index.js"></script>
+		<!--后面需要js中用到了jq，所以先引入jQuery，再引入js-->
+		
+		<embed src="bgm.mp3" />
+	</body>
+</html>

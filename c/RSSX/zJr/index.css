@@ -1,0 +1,128 @@
+*{
+	margin: 0;
+	padding: 0;
+	/*去掉浏览器的默认间隙*/
+}
+/*给窗口设置一个背景颜色*/
+body{
+	background-color: pink;
+}
+
+/*id选择器*/
+#box{
+	background: url(img/背景1.png);
+	width: 1200px;
+	height: 800px;
+	/*按照我们给的比例进行缩放，显示全部*/
+	background-size: 100% 100%;
+	margin: 100px auto;
+	position: relative;
+	/*里面要放东西所以提前设置相对*/
+}
+
+#section1{
+	width: 100%;
+	height: 30%;
+	position: absolute;
+}
+#clock{
+	position: absolute;
+	width: 80px;
+	height: 120px;
+	background:url(img/表.png);
+	background-size: 100% 100%;
+	top: 0%;
+	left: 32%;
+	
+}
+#clock #count {
+	font-size: 30px;
+	color: purple;
+	text-align: center;
+	line-height: 140px;
+}
+#section1 #helicopter{
+	position: absolute;
+	width: 120px;
+	height: 120px;
+	left: 45%;
+	top: 7%;
+	
+}
+#section1 #scoreboard{
+	position: absolute;
+	width: 300px;
+	height: 60px;
+	background: url(img/分数.png);
+	background-size: 100% 100%;
+	left: 65%;
+	top: 7%;
+}
+
+#section1 #scoreboard #score{
+	font-size: 40px;
+	text-align: center;
+	line-height: 60px;
+	text-indent: 150px;
+}
+#section2{
+	width: 1200px;
+	height: 320px;
+	position: absolute;
+	top: 248px;
+	
+}
+#marisa{
+	position: absolute;
+	width: 12%;
+	left: 8%;
+	top: 72%;
+	
+}
+#cai{
+	position: absolute;
+
+	width: 15%;
+	left: 30%;
+	top: 77%;
+}
+#bin{
+	position: relative;
+	top: 87%;
+	left: 60%;
+	
+}
+#bin img{
+	margin-left: 3%;
+	width: 60px;
+}
+
+#section3{
+	width: 1200px;
+	height: 280px;
+	position: absolute;
+	top: 78%;
+	left: 480px;
+	
+}
+/*每次按下我们进行缩小*/
+#section3 img{
+	width: 150px;
+	height: 50px;
+	
+}
+/*啤酒瓶我们是隐藏的  就是提供给你进行克隆的*/
+#hSec{
+	position: absolute;
+	width: 16%;
+	height: 16%;
+	top: 60%;
+}
+.rubbish_recycle_rub{
+	position: absolute;
+	width: 80px;
+	height: 80px;
+	left: 136px;
+	top: -16px;	
+}
+
