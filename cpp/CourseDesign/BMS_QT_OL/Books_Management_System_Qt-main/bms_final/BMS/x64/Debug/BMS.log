@@ -1,0 +1,50 @@
+﻿  BMS.cpp
+  BookItemDrawer.cpp
+  FileManage.cpp
+  FindPassword.cpp
+  HeadPor.cpp
+  ListLeftOfA.cpp
+  ListLeftOfB.cpp
+  ListMessage.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\BookItemDrawer.h(3,10): fatal error C1083: 无法打开包括文件: “QStyledItemDelegate”: No such file or directory (编译源文件 src\BookItemDrawer.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\ListLeftOfA.h(3,10): fatal error C1083: 无法打开包括文件: “QStyledItemDelegate”: No such file or directory (编译源文件 src\ListLeftOfA.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\ListMessage.h(3,10): fatal error C1083: 无法打开包括文件: “QStyledItemDelegate”: No such file or directory (编译源文件 src\ListMessage.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\FindPassword.h(3,10): fatal error C1083: 无法打开包括文件: “QDialog”: No such file or directory (编译源文件 src\FindPassword.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\ListLeftOfB.h(3,10): fatal error C1083: 无法打开包括文件: “QStyledItemDelegate”: No such file or directory (编译源文件 src\ListLeftOfB.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\HeadPor.h(3,10): fatal error C1083: 无法打开包括文件: “QFrame”: No such file or directory (编译源文件 src\HeadPor.cpp)
+  ListRightOfA.cpp
+  ListRightOfB.cpp
+  main.cpp
+  ManaBookItem.cpp
+  Manager.cpp
+  ManaUserItem.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\ManaBookItem.h(3,10): fatal error C1083: 无法打开包括文件: “QtGui”: No such file or directory (编译源文件 src\ManaBookItem.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\ListRightOfB.h(3,10): fatal error C1083: 无法打开包括文件: “QStyledItemDelegate”: No such file or directory (编译源文件 src\ListRightOfB.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\ListRightOfA.h(3,10): fatal error C1083: 无法打开包括文件: “QStyledItemDelegate”: No such file or directory (编译源文件 src\ListRightOfA.cpp)
+  MessageButton.cpp
+  MessageWindow.cpp
+  MgInterface.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\ManaUserItem.h(3,10): fatal error C1083: 无法打开包括文件: “QtGui”: No such file or directory (编译源文件 src\ManaUserItem.cpp)
+  MyLoanItem.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\MessageButton.h(3,10): fatal error C1083: 无法打开包括文件: “QFrame”: No such file or directory (编译源文件 src\MessageButton.cpp)
+  People.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\MessageWindow.h(3,10): fatal error C1083: 无法打开包括文件: “QDialog”: No such file or directory (编译源文件 src\MessageWindow.cpp)
+  Register.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\MgInterface.h(3,10): fatal error C1083: 无法打开包括文件: “QtGui”: No such file or directory (编译源文件 src\MgInterface.cpp)
+  TipWindow.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\MyLoanItem.h(3,10): fatal error C1083: 无法打开包括文件: “QWidget”: No such file or directory (编译源文件 src\MyLoanItem.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\TipWindow.h(7,10): fatal error C1083: 无法打开包括文件: “QDialog”: No such file or directory (编译源文件 src\FileManage.cpp)
+  User.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\Register.h(3,10): fatal error C1083: 无法打开包括文件: “QDialog”: No such file or directory (编译源文件 src\Register.cpp)
+  UserInterface.cpp
+  WinMyInfo.cpp
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\TipWindow.h(7,10): fatal error C1083: 无法打开包括文件: “QDialog”: No such file or directory (编译源文件 src\TipWindow.cpp)
+  源.cpp
+c1xx : fatal error C1083: 无法打开源文件: “源.cpp”: No such file or directory
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\UserInterface.h(3,10): fatal error C1083: 无法打开包括文件: “QWidget”: No such file or directory (编译源文件 src\UserInterface.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\WinMyInfo.h(3,10): fatal error C1083: 无法打开包括文件: “QtGui”: No such file or directory (编译源文件 src\WinMyInfo.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\TipWindow.h(7,10): fatal error C1083: 无法打开包括文件: “QDialog”: No such file or directory (编译源文件 src\Manager.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\TipWindow.h(7,10): fatal error C1083: 无法打开包括文件: “QDialog”: No such file or directory (编译源文件 src\User.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\TipWindow.h(7,10): fatal error C1083: 无法打开包括文件: “QDialog”: No such file or directory (编译源文件 src\People.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\headpor.h(3,10): fatal error C1083: 无法打开包括文件: “QFrame”: No such file or directory (编译源文件 src\BMS.cpp)
+D:\cbb\Books_Management_System_Qt-main\bms_final\BMS\src\headpor.h(3,10): fatal error C1083: 无法打开包括文件: “QFrame”: No such file or directory (编译源文件 src\main.cpp)

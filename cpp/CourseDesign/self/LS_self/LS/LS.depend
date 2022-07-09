@@ -1,0 +1,114 @@
+# depslib dependency file v1.0
+1630898697 source:d:\cbb\ls\book.cpp
+	"header.h"
+	"book.h"
+
+1630743622 d:\cbb\ls\header.h
+	<iostream>
+	<stdio.h>
+	<iomanip>
+	<cstdlib>
+	<fstream>
+	<sstream>
+	<string>
+
+1630749002 d:\cbb\ls\book.h
+	"header.h"
+
+1630914136 source:d:\cbb\ls\initialize.cpp
+	"initialize.h"
+
+1630743622 d:\cbb\ls\initialize.h
+	<iostream>
+	<fstream>
+	<sstream>
+
+1630926577 source:d:\cbb\ls\curd.cpp
+	"header.h"
+	"book.h"
+	"curd.h"
+
+1630902009 d:\cbb\ls\curd.h
+	"header.h"
+	"student.h"
+
+1630743622 source:d:\cbb\ls\menu.cpp
+	"menu.h"
+	"header.h"
+
+1630743622 d:\cbb\ls\menu.h
+
+1630926473 source:d:\cbb\ls\main.cpp
+	<iostream>
+	<cstdlib>
+	<stdlib.h>
+	"initialize.h"
+	"menu.h"
+	"book.h"
+	"curd.h"
+	"student.h"
+	"curdstudent.h"
+	"system.h"
+	"admin.h"
+	"lore.h"
+	"curdadmin.h"
+	"header.h"
+
+1630902288 d:\cbb\ls\student.h
+	"header.h"
+	"book.h"
+
+1630925441 source:d:\cbb\ls\curdstudent.cpp
+	"header.h"
+	"student.h"
+	"curdstudent.h"
+
+1630902972 d:\cbb\ls\curdstudent.h
+	"header.h"
+	"book.h"
+
+1630903533 source:d:\cbb\ls\student.cpp
+	"header.h"
+	"student.h"
+
+1630926130 source:d:\cbb\ls\admin.cpp
+	"header.h"
+	"admin.h"
+
+1630912288 d:\cbb\ls\admin.h
+	"header.h"
+	"book.h"
+
+1630925441 source:d:\cbb\ls\lore.cpp
+	"header.h"
+	"admin.h"
+	"lore.h"
+
+1630923731 source:d:\cbb\ls\system.cpp
+	"header.h"
+	"system.h"
+
+1630925448 source:d:\cbb\ls\curdadmin.cpp
+	"header.h"
+	"admin.h"
+	"curdadmin.h"
+
+1630912201 d:\cbb\ls\curdadmin.h
+	"header.h"
+	"book.h"
+
+1630913120 d:\cbb\ls\lore.h
+	"header.h"
+	"admin.h"
+
+1630911463 d:\cbb\ls\system.h
+
+1630926525 source:d:\cbb\ls\is_admin.cpp
+	"header.h"
+	"admin.h"
+
+1630927488 source:d:\cbb\ls\change_password.cpp
+
+1630927502 source:d:\cbb\ls\check_infor.cpp
+	"header.h"
+

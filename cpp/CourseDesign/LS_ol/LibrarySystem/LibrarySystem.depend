@@ -1,0 +1,111 @@
+# depslib dependency file v1.0
+1630754899 source:d:\cbb\librarysystem\book.cpp
+	"book.h"
+	"student.h"
+	"main.h"
+	<string>
+	<iostream>
+
+1630668689 d:\cbb\librarysystem\book.h
+	<iostream>
+	<fstream>
+	<string>
+	<sstream>
+	<iomanip>
+
+1630505199 d:\cbb\librarysystem\student.h
+	<string>
+	<vector>
+	<iostream>
+	<fstream>
+	<sstream>
+	<string>
+
+1630502272 d:\cbb\librarysystem\main.h
+	<iostream>
+	<string>
+	<vector>
+	"book.h"
+	"student.h"
+	<iomanip>
+	<cstdlib>
+
+1630754606 source:d:\cbb\librarysystem\main.cpp
+	<cstdlib>
+	"main.h"
+
+1630508113 source:d:\cbb\librarysystem\student.cpp
+	"book.h"
+	"student.h"
+	"main.h"
+	<iostream>
+
+1630502504 source:d:\cbb\librarysystem\menu1.cpp
+	"main.h"
+	<cstdlib>
+
+1630585248 source:d:\cbb\librarysystem\menu2.cpp
+	"main.h"
+	<cstdlib>
+
+1630502504 source:d:\cbb\librarysystem\menu3.cpp
+	"main.h"
+	<cstdlib>
+
+1630755284 source:d:\cbb\librarysystem\initialize.cpp
+	"main.h"
+
+1630502826 source:d:\cbb\librarysystem\is_administrator.cpp
+	"main.h"
+
+1630502826 source:d:\cbb\librarysystem\is_student.cpp
+	"main.h"
+
+1630502826 source:d:\cbb\librarysystem\wrong_input.cpp
+	"main.h"
+
+1630503027 source:d:\cbb\librarysystem\mag_book.cpp
+	"main.h"
+
+1630503027 source:d:\cbb\librarysystem\show_book_list.cpp
+	"main.h"
+
+1630503027 source:d:\cbb\librarysystem\show_student_list.cpp
+	"main.h"
+
+1630503066 source:d:\cbb\librarysystem\mag_student.cpp
+	"main.h"
+
+1630503209 source:d:\cbb\librarysystem\change_password.cpp
+	"main.h"
+
+1630503209 source:d:\cbb\librarysystem\choose_book.cpp
+	"main.h"
+
+1630503209 source:d:\cbb\librarysystem\give_mark.cpp
+	"main.h"
+
+1630503286 source:d:\cbb\librarysystem\check_info.cpp
+	"main.h"
+
+1630503286 source:d:\cbb\librarysystem\my_book.cpp
+	"main.h"
+
+1630503339 source:d:\cbb\librarysystem\showbookh.cpp
+	"main.h"
+
+1630503497 source:d:\cbb\librarysystem\is_same_book_id.cpp
+	"main.h"
+
+1630503497 source:d:\cbb\librarysystem\is_same_book_name.cpp
+	"main.h"
+
+1630503497 source:d:\cbb\librarysystem\is_same_student_addr.cpp
+	"main.h"
+
+1630503497 source:d:\cbb\librarysystem\is_same_student_name.cpp
+	"main.h"
+
+1630503497 source:d:\cbb\librarysystem\is_same_student_tele.cpp
+	"main.h"
+

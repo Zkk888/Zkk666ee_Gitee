@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="LibrarySystem" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/LibrarySystem" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/LibrarySystem" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="book.cpp" />
+		<Unit filename="book.h" />
+		<Unit filename="change_password.cpp" />
+		<Unit filename="check_info.cpp" />
+		<Unit filename="choose_book.cpp" />
+		<Unit filename="give_mark.cpp" />
+		<Unit filename="initialize.cpp" />
+		<Unit filename="is_administrator.cpp" />
+		<Unit filename="is_same_book_id.cpp" />
+		<Unit filename="is_same_book_name.cpp" />
+		<Unit filename="is_same_student_addr.cpp" />
+		<Unit filename="is_same_student_name.cpp" />
+		<Unit filename="is_same_student_tele.cpp" />
+		<Unit filename="is_student.cpp" />
+		<Unit filename="mag_book.cpp" />
+		<Unit filename="mag_student.cpp" />
+		<Unit filename="main.cpp" />
+		<Unit filename="main.h" />
+		<Unit filename="menu1.cpp" />
+		<Unit filename="menu2.cpp" />
+		<Unit filename="menu3.cpp" />
+		<Unit filename="my_book.cpp" />
+		<Unit filename="show_book_list.cpp" />
+		<Unit filename="show_student_list.cpp" />
+		<Unit filename="showbookh.cpp" />
+		<Unit filename="student.cpp" />
+		<Unit filename="student.h" />
+		<Unit filename="wrong_input.cpp" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
