@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/DB/class" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/DB/关系数据库" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/DB/数据库基础" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/c/CSX" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/c/CStandardLibrary" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/c/LYclass" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/c/Pseudocode" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/c/RSSX" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/c/dateStructureAndAlgorithm" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/CourseDesign" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/STL" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/book" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/competition" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/cppExperiment" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/cpppta" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/knowledge" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/qt" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/cpp/stream" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/csharp" charset="GBK" />
+  </component>
+</project>
