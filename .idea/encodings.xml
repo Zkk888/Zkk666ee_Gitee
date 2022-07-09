@@ -20,5 +20,10 @@
     <file url="file://$PROJECT_DIR$/cpp/qt" charset="GBK" />
     <file url="file://$PROJECT_DIR$/cpp/stream" charset="GBK" />
     <file url="file://$PROJECT_DIR$/csharp" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/java/Foundation" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/java/Frame" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/java/Front-End" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/java/dataBase" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/java/dateStructureAndAlgorithm" charset="GBK" />
   </component>
 </project>
